@@ -46,7 +46,6 @@ Environment variables and settings
 | Topic | Description |
 |-------|-------------|
 | 🤖 **[Agent Deployment](Agent-Deployment)** | Install agents on your servers |
-| 🔌 **[API Reference](API-Reference)** | REST API documentation |
 | 🎯 **[Detection Rules](Detection-Rules)** | Threat detection configuration |
 | 🚨 **[Alert Management](Alert-Management)** | Working with alerts |
 
